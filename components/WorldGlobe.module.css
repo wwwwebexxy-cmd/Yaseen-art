@@ -1,0 +1,303 @@
+.globeSection {
+  display: block;
+  min-height: 155svh;
+  padding: 0;
+  overflow: clip;
+  isolation: isolate;
+  background: radial-gradient(ellipse at 68% 48%, rgba(186, 143, 86, 0.075), transparent 48%), #080807;
+  border-top: 1px solid var(--card-border);
+}
+
+.stickyFrame {
+  position: sticky;
+  top: 0;
+  min-height: 100svh;
+  display: flex;
+  align-items: center;
+}
+
+.inner {
+  width: min(1200px, calc(100% - 4rem));
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+  align-items: center;
+  gap: clamp(1rem, 4vw, 4rem);
+}
+
+.copy {
+  position: relative;
+  z-index: 2;
+}
+
+.eyebrow {
+  display: block;
+  color: var(--primary);
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  margin-bottom: 1.4rem;
+}
+
+.copy h2 {
+  max-width: 11ch;
+  margin: 0;
+  color: var(--foreground);
+  font-size: clamp(2.7rem, 5vw, 5.2rem);
+  font-weight: 700;
+  line-height: 1.03;
+  letter-spacing: -0.06em;
+}
+
+.copy h2 span {
+  color: var(--primary);
+}
+
+.copy p {
+  max-width: 30rem;
+  margin: 1.5rem 0 2rem;
+  color: var(--text-muted);
+  font-size: clamp(0.95rem, 1.35vw, 1.1rem);
+  line-height: 1.65;
+}
+
+.locationCard {
+  display: inline-flex;
+  align-items: flex-start;
+  gap: 0.9rem;
+  padding: 1rem 1.25rem;
+  border: 1px solid var(--card-border);
+  background: rgba(186, 143, 86, 0.075);
+}
+
+.locationCard strong,
+.locationCard a {
+  display: block;
+}
+
+.locationCard strong {
+  color: var(--foreground);
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+.locationCard a {
+  width: fit-content;
+  margin-top: 0.35rem;
+  color: var(--secondary);
+  font-size: 0.82rem;
+  text-decoration: underline;
+  text-underline-offset: 0.25rem;
+}
+
+.locationCard a:hover,
+.locationCard a:focus-visible {
+  color: var(--foreground);
+}
+
+.locationDot {
+  flex: none;
+  width: 0.55rem;
+  height: 0.55rem;
+  margin-top: 0.35rem;
+  border-radius: 50%;
+  background: var(--primary);
+  box-shadow: 0 0 0 0.25rem rgba(186, 143, 86, 0.17);
+}
+
+.scrollHint {
+  display: block;
+  margin-top: 2rem;
+  color: var(--text-muted);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.visual {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-width: 0;
+  height: min(78svh, 720px);
+}
+
+.visual::before {
+  content: "";
+  position: absolute;
+  z-index: 0;
+  width: 70%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: rgba(186, 143, 86, 0.11);
+  filter: blur(55px);
+}
+
+.visual::after {
+  content: "";
+  position: absolute;
+  z-index: 0;
+  inset: 0;
+  background-image: radial-gradient(rgba(217, 189, 141, 0.3) 0.8px, transparent 0.8px);
+  background-size: 42px 42px;
+  mask-image: radial-gradient(ellipse, black 36%, transparent 75%);
+  pointer-events: none;
+}
+
+.orbit {
+  position: absolute;
+  z-index: 0;
+  width: 98%;
+  aspect-ratio: 1.35;
+  border: 1px solid rgba(186, 143, 86, 0.22);
+  border-radius: 50%;
+  transform: rotate(-23deg);
+}
+
+.canvasHost {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+}
+
+.canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.staticGlobe {
+  position: absolute;
+  width: min(72%, 520px);
+  aspect-ratio: 1;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 28%, transparent 35%, rgba(0, 0, 0, 0.64) 87%), url("/earth-blue-marble.webp") 61% center / auto 100%;
+  box-shadow: inset -1rem -0.75rem 2rem rgba(0, 0, 0, 0.38), 0 0 3rem rgba(186, 143, 86, 0.17);
+}
+
+.canvasHost[data-ready="true"] .staticGlobe {
+  display: none;
+}
+
+.globeLabel {
+  position: absolute;
+  z-index: 2;
+  left: 50%;
+  bottom: 8%;
+  transform: translate(-50%, 0.5rem);
+  color: var(--foreground);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.23em;
+  white-space: nowrap;
+  opacity: 0;
+  transition: opacity 0.35s ease, transform 0.35s ease;
+}
+
+.globeLabel span {
+  color: var(--primary);
+  padding: 0 0.5rem;
+}
+
+.globeSection[data-arrived="true"] .globeLabel {
+  opacity: 1;
+  transform: translate(-50%, 0);
+}
+
+.imageCredit {
+  position: absolute;
+  z-index: 2;
+  right: 0;
+  bottom: 0;
+  color: var(--text-muted);
+  font-size: 0.68rem;
+  opacity: 0.72;
+}
+
+.imageCredit:hover,
+.imageCredit:focus-visible {
+  opacity: 1;
+  color: var(--foreground);
+}
+
+@media (max-width: 768px) {
+  .globeSection {
+    min-height: 130svh;
+  }
+
+  .inner {
+    width: min(540px, calc(100% - 2rem));
+    grid-template-columns: 1fr;
+    gap: 0;
+    padding: 5rem 0 1rem;
+  }
+
+  .copy h2 {
+    max-width: none;
+    font-size: clamp(2.2rem, 8vw, 3.3rem);
+  }
+
+  .copy p {
+    margin: 0.65rem 0 1rem;
+    line-height: 1.5;
+  }
+
+  .eyebrow {
+    margin-bottom: 0.65rem;
+  }
+
+  .scrollHint {
+    margin-top: 0.9rem;
+  }
+
+  .visual {
+    height: min(48svh, 480px);
+    min-height: 250px;
+  }
+
+  .globeLabel {
+    bottom: 3%;
+  }
+}
+
+@media (max-width: 480px) {
+  .locationCard {
+    padding: 0.7rem 0.85rem;
+  }
+
+  .copy p {
+    font-size: 0.88rem;
+  }
+
+  .imageCredit {
+    font-size: 0.6rem;
+  }
+}
+
+@media (max-height: 640px) and (max-width: 768px) {
+  .globeSection {
+    min-height: 0;
+  }
+
+  .stickyFrame {
+    position: relative;
+  }
+
+  .visual {
+    height: 300px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .globeLabel {
+    transition: none;
+  }
+}

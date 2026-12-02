@@ -4,6 +4,7 @@ import Services from "../components/Services";
 import StickyFeatures from "../components/StickyFeatures";
 import Contact from "../components/Contact";
 import ScrollMarquee from "../components/ScrollMarquee";
+import WorldGlobe from "../components/WorldGlobe";
 
 export default function Home() {
   return (
@@ -18,6 +19,7 @@ export default function Home() {
       
       <StickyFeatures />
       <Contact />
+      <WorldGlobe />
     </main>
   );
 }
