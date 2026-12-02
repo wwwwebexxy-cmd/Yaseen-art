@@ -3,6 +3,7 @@ import "./globals.css";
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
 import ScrollToTop from "../components/ScrollToTop";
+import FloatingContact from "../components/FloatingContact";
 
 export const metadata: Metadata = {
   title: "Yaseen Art & Decor LLC | Interior Design & Installation",
@@ -23,6 +24,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         </div>
         <Footer />
         <ScrollToTop />
+        <FloatingContact />
       </body>
     </html>
   );
