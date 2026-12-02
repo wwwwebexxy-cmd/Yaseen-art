@@ -1,12 +1,13 @@
 :root {
-  --background: #000000;
-  --foreground: #ffffff;
-  --primary: #3b82f6;
-  --primary-glow: rgba(59, 130, 246, 0.5);
-  --secondary: #8b5cf6;
-  --card-bg: rgba(255, 255, 255, 0.05);
-  --card-border: rgba(255, 255, 255, 0.1);
-  --text-muted: #a1a1aa;
+  --background: #050505;
+  --foreground: #f7f3e9;
+  --primary: #ba8f56;
+  --primary-glow: rgba(186, 143, 86, 0.34);
+  --secondary: #d9bd8d;
+  --surface: #111111;
+  --card-bg: rgba(255, 255, 255, 0.045);
+  --card-border: rgba(186, 143, 86, 0.24);
+  --text-muted: #c4c4b7;
 }
 
 html {

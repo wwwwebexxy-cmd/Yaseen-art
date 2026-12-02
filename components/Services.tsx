@@ -3,27 +3,33 @@ import ScrollReveal from "./ScrollReveal";
 
 const services = [
   {
-    title: "Residential Design",
+    title: "Custom Sculptures & Models",
+    description: "Custom sculptures, special-shaped installations and architectural models.",
     image: "https://images.unsplash.com/photo-1618219908412-a29a1bb7b86e?auto=format&fit=crop&w=800&q=80"
   },
   {
-    title: "Commercial Spaces",
+    title: "2D & 3D Figures",
+    description: "Bespoke figures that bring creative visions to life in detailed 2D and 3D form.",
     image: "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=800&q=80"
   },
   {
-    title: "Space Planning",
+    title: "Event & Wedding Decor",
+    description: "Decorative elements and memorable settings for weddings and special events.",
     image: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80"
   },
   {
-    title: "Custom Furniture",
+    title: "Interior Decor & Fountains",
+    description: "Interior decor elements, fountains and decorative water features (shalal).",
     image: "https://images.unsplash.com/photo-1538688525198-9b88f6f53126?auto=format&fit=crop&w=800&q=80"
   },
   {
-    title: "Lighting Design",
+    title: "Painting & Building Works",
+    description: "Painting, wall plastering, artwork, building works and maintenance.",
     image: "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=800&q=80"
   },
   {
-    title: "Art Curation",
+    title: "Decorative Materials & Installation",
+    description: "Fiber mould, GRC, GRP and EIFS are durable, versatile materials for modern construction. Yaseen also provides expert fixing and decorative solutions with Styrofoam.",
     image: "https://plus.unsplash.com/premium_photo-1683140589868-4f9b38110050?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
   }
 ];
@@ -37,7 +43,7 @@ export default function Services() {
         </ScrollReveal>
         <ScrollReveal direction="up" delay={0.2}>
           <p className="section-subtitle">
-            Everything you need to transform your space. From the first sketch to the final installation, we handle the heavy lifting so you can enjoy your new home.
+            From artistic features and decorative water elements to building finishes and event decor, our work pairs creative design with skilled installation.
           </p>
         </ScrollReveal>
         <div className={styles.grid}>
@@ -46,7 +52,10 @@ export default function Services() {
               <div className={styles.card}>
                 <img src={service.image} alt={service.title} className={styles.cardImage} />
                 <div className={styles.overlay}>
-                  <h3 className={styles.cardTitle}>{service.title}</h3>
+                  <div className={styles.cardText}>
+                    <h3 className={styles.cardTitle}>{service.title}</h3>
+                    <p className={styles.cardDescription}>{service.description}</p>
+                  </div>
                 </div>
               </div>
             </ScrollReveal>

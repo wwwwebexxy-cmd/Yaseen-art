@@ -79,7 +79,7 @@
 
 .primaryBtn {
   background: var(--primary);
-  color: #fff;
+  color: #171811;
   padding: 1rem 2rem;
   border-radius: 999px;
   font-weight: 600;
@@ -91,7 +91,8 @@
 .primaryBtn:hover {
   transform: translateY(-2px);
   box-shadow: 0 4px 25px var(--primary-glow);
-  background: #2563eb;
+  background: var(--secondary);
+  color: #171811;
 }
 
 .secondaryBtn {
@@ -103,11 +104,11 @@
   font-size: 1.125rem;
   transition: all 0.3s ease;
   backdrop-filter: blur(10px);
-  border: 1px solid rgba(255,255,255,0.2);
+  border: 1px solid var(--card-border);
 }
 
 .secondaryBtn:hover {
-  background: rgba(0, 0, 0, 0.7);
+  background: rgba(186, 143, 86, 0.18);
 }
 
 .wavyDivider {

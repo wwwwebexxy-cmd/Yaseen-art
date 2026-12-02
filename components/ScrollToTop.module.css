@@ -23,7 +23,7 @@
 
 .scrollToTopBtn:hover {
   background-color: var(--primary);
-  color: var(--foreground);
+  color: #171811;
   transform: translateY(0) scale(1.1);
   box-shadow: 0 0 15px var(--primary-glow);
 }

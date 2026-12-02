@@ -26,18 +26,23 @@ export default function About() {
             <h2 className="section-title text-gradient" style={{ textAlign: 'left', margin: 0 }}>About Us</h2>
           </ScrollReveal>
           <ScrollReveal direction="up" delay={0.2}>
-            <h3 className={styles.heading}>We design spaces that feel like home.</h3>
+            <h3 className={styles.heading}>Creative design, made personal.</h3>
           </ScrollReveal>
           <ScrollReveal direction="up" delay={0.3}>
             <p className={styles.paragraph}>
-              Great aesthetics meet everyday functionality. We don't just decorate rooms; we design bespoke living spaces tailored perfectly to your lifestyle.
+              We are delighted to welcome you as a valued customer to Yaseen Art & Decor LLC. We specialize in transforming spaces into beautiful, functional and inspiring environments. Whether you are redesigning your home, office or any other space, our skilled designers bring your vision to life with unique, personalized designs that reflect your style and needs. Thank you for choosing us to accompany you on your journey to a more beautiful space.
+            </p>
+          </ScrollReveal>
+          <ScrollReveal direction="up" delay={0.35}>
+            <p className={styles.paragraph}>
+              Yaseen Art & Decor blends creativity with functionality across artistic and decorative solutions for homes and offices. Known for its unique designs and attention to detail, the company creates everything from bespoke wall art to elegant home accessories, adding sophistication and personality to a space. Whether revamping a living room with a striking centerpiece or adding subtle elegance to an office, Yaseen Art & Decor brings quality craftsmanship and imaginative designs to a variety of aesthetic preferences.
             </p>
           </ScrollReveal>
           <ScrollReveal direction="up" delay={0.4}>
             <ul className={styles.featureList}>
-              <li>Award-winning interior designers</li>
-              <li>Premium material selection</li>
-              <li>End-to-end project management</li>
+              <li>15 years of interior design and installation experience</li>
+              <li>Bespoke 2D and 3D designs</li>
+              <li>Fiber moulding, GRC, GRP, EIFS and Styrofoam expertise</li>
             </ul>
           </ScrollReveal>
         </div>

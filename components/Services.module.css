@@ -31,10 +31,12 @@
 .overlay {
   position: absolute;
   inset: 0;
-  background: rgba(0, 0, 0, 0.4);
+  background: linear-gradient(180deg, transparent 25%, rgba(0, 0, 0, 0.9) 100%);
   display: flex;
-  align-items: center;
-  justify-content: center;
+  align-items: flex-start;
+  justify-content: flex-end;
+  flex-direction: column;
+  padding: 1.25rem;
   opacity: 0;
   transition: opacity 0.3s ease;
 }
@@ -44,11 +46,23 @@
 }
 
 .cardTitle {
-  font-size: 1.5rem;
+  font-size: 1.2rem;
   font-weight: 700;
   color: white;
-  text-align: center;
-  padding: 1rem;
+  margin: 0 0 0.5rem;
+}
+
+.cardDescription {
+  color: #f7f3e9;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  margin: 0;
+}
+
+@media (hover: none) {
+  .overlay {
+    opacity: 1;
+  }
 }
 
 @media (max-width: 992px) {

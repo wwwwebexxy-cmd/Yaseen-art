@@ -1,45 +1,57 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import Image from "next/image";
 import styles from "./StickyFeatures.module.css";
 import ScrollReveal from "./ScrollReveal";
 
 const features = [
   {
     id: 1,
-    title: "Unmatched Speed",
-    description: "We optimize every byte so your website loads in milliseconds.",
-    image: "https://images.unsplash.com/photo-1518770660439-4636190af475?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+    title: "European-Designed Pillars",
+    description: "The Yaseen Art & Decor European-designed pillar adds elegance and sophistication to a space.",
+    image: "/portfolio/decorative-pillar.jpg",
+    width: 239,
+    height: 512,
   },
   {
     id: 2,
-    title: "Pixel Perfect",
-    description: "Meticulous attention to detail ensures your design looks flawless on all devices.",
-    image: "https://images.unsplash.com/photo-1558655146-d09347e92766?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+    title: "3D Figures & Sculptures",
+    description: "Exquisite 3D figures bring creativity and character to a space.",
+    image: "/portfolio/horse-figure.jpg",
+    width: 410,
+    height: 308,
   },
   {
     id: 3,
-    title: "Secure by Default",
-    description: "Top-tier security practices keep your user data safe and sound.",
-    image: "https://images.unsplash.com/photo-1555949963-aa79dcee981c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+    title: "Bespoke 2D Figures",
+    description: "Custom figure designs turn creative visions into personalized artistic expressions.",
+    image: "/portfolio/swan-sculpture.jpg",
+    width: 615,
+    height: 615,
   },
   {
     id: 4,
-    title: "Data Driven",
-    description: "Built-in analytics to help you make informed business decisions.",
-    image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+    title: "Styrofoam Shapes & Sculptures",
+    description: "3D and 2D shapes and sculptures, including expanded and extruded polystyrene blocks and sheets.",
+    image: "/portfolio/sculptural-chair.jpg",
+    width: 458,
+    height: 812,
   },
   {
     id: 5,
-    title: "Cloud Native",
-    description: "Easily scalable infrastructure that grows with your business.",
-    image: "https://images.unsplash.com/photo-1451187580459-43490279c0fa?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+    title: "Building Decor & Installation",
+    description: "Supply and installation of interior and exterior building decor, EIFS, exhibition stands and cabin partitions.",
+    image: "/portfolio/decorative-arch.jpg",
+    width: 615,
+    height: 615,
   },
   {
     id: 6,
-    title: "24/7 Support",
-    description: "Our dedicated team is always here to help you succeed.",
-    image: "https://images.unsplash.com/photo-1521737604893-d14cc237f11d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+    title: "Event Decor & Finishes",
+    description: "Social and commercial event decor, wall plastering and paint artwork, Rockwool, GRC, fiber, GRP, fibre moulding and boxes.",
+    image: "/portfolio/eagle-sculpture.jpg",
+    width: 615,
+    height: 615,
   }
 ];
 
@@ -52,17 +64,23 @@ export default function StickyFeatures() {
         <div className={styles.splitLayout}>
           <div className={styles.textContent}>
             <ScrollReveal direction="up" delay={0.1}>
-              <h2 className="section-title text-gradient" style={{ textAlign: 'left', margin: 0 }}>Why Choose Us</h2>
+              <h2 className="section-title text-gradient" style={{ textAlign: 'left', margin: 0 }}>Products & Specialties</h2>
             </ScrollReveal>
             <ScrollReveal direction="up" delay={0.3}>
               <p className={styles.description}>
-                We provide unmatched quality and service. Explore our core features below and see why we are the best choice for your next project.
+                Yaseen Art & Decor LLC boasts 15 years of experience in interior design and installation, specializing in innovative materials and techniques. The team works with fiber moulding, Glass Reinforced Concrete (GRC), Glass Reinforced Plastic (GRP), Exterior Insulation and Finish System (EIFS), and Styrofoam design. Whether creating intricate 3D models or detailed 2D designs, Yaseen Art & Decor combines quality and creativity in bespoke solutions that bring functionality and aesthetic appeal together with precision and artistry.
               </p>
             </ScrollReveal>
           </div>
           <div className={styles.imageContent}>
             <ScrollReveal direction="left" delay={0.2}>
-              <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&q=80&w=800" alt="Why Choose Us" className={styles.mainImage} />
+              <Image
+                src="/portfolio/decorative-arch.jpg"
+                alt="Decorative arch and pillar installation"
+                width={615}
+                height={615}
+                className={styles.mainImage}
+              />
             </ScrollReveal>
           </div>
         </div>
@@ -73,7 +91,13 @@ export default function StickyFeatures() {
           <div className={styles.sliderTrack}>
             {features.concat(features).map((feature, index) => (
               <div key={`${feature.id}-${index}`} className={styles.slideCard}>
-                <img src={feature.image} alt={feature.title} className={styles.slideImage} />
+                <Image
+                  src={feature.image}
+                  alt={feature.title}
+                  width={feature.width}
+                  height={feature.height}
+                  className={styles.slideImage}
+                />
                 <div className={styles.slideContent}>
                   <h3 className={styles.slideTitle}>{feature.title}</h3>
                   <p className={styles.slideDesc}>{feature.description}</p>

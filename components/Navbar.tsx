@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
+import BrandLogo from "./BrandLogo";
 import styles from "./Navbar.module.css";
 
 export default function Navbar() {
@@ -9,9 +10,15 @@ export default function Navbar() {
 
   return (
     <nav className={styles.navbar}>
-      <div className={styles.logo}>
-        <span className="text-gradient">Luxe</span>Interiors
-      </div>
+      <Link href="#home" className={styles.logo} aria-label="Yaseen Art & Decor LLC home">
+        <span className={styles.logoMark} aria-hidden="true">
+          <BrandLogo className={styles.logoImage} />
+        </span>
+        <span className={styles.brandCopy}>
+          <span className={styles.brandName}>Yaseen</span>
+          <span className={styles.brandDescriptor}>Art & Decor LLC</span>
+        </span>
+      </Link>
       
       {/* Mobile Toggle Button */}
       <button 
@@ -25,7 +32,7 @@ export default function Navbar() {
       <div className={`${styles.navLinks} ${isOpen ? styles.navLinksOpen : ''}`}>
         <Link href="#home" className={styles.navLink} onClick={() => setIsOpen(false)}>Home</Link>
         <Link href="#about" className={styles.navLink} onClick={() => setIsOpen(false)}>About</Link>
-        <Link href="#services" className={styles.navLink} onClick={() => setIsOpen(false)}>Service</Link>
+        <Link href="#services" className={styles.navLink} onClick={() => setIsOpen(false)}>Services</Link>
         {/* <Link href="#features" className={styles.navLink} onClick={() => setIsOpen(false)}>Why Choose Us</Link> */}
         <Link href="#contact" className={styles.navLink} onClick={() => setIsOpen(false)}>Contact</Link>
       </div>

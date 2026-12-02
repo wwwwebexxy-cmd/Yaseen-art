@@ -9,7 +9,7 @@ export default function Hero() {
           <div className={styles.overlayContent}>
              <ScrollReveal direction="up" delay={0.2}>
                <h1 className={styles.title}>
-                Design Your <br /><span className="text-gradient">Dream Space</span>
+                Interior Design <br /><span className="text-gradient">Art & Decor</span>
               </h1>
              </ScrollReveal>
           </div>
@@ -18,13 +18,13 @@ export default function Hero() {
            <div className={styles.overlayContentRight}>
               <ScrollReveal direction="up" delay={0.4}>
                 <p className={styles.subtitle}>
-                  Transforming houses into breathtaking homes. We craft modern, functional, and luxurious interiors tailored perfectly to your lifestyle.
+                  Fifteen years of interior design and installation, from bespoke spaces and sculptures to decorative finishes.
                 </p>
               </ScrollReveal>
               <ScrollReveal direction="up" delay={0.6}>
                 <div className={styles.ctaGroup}>
-                  <a href="#contact" className={styles.primaryBtn}>Get Started</a>
-                  <a href="#features" className={styles.secondaryBtn}>Portfolio</a>
+                  <a href="#contact" className={styles.primaryBtn}>Discuss Your Project</a>
+                  <a href="#features" className={styles.secondaryBtn}>Products & Portfolio</a>
                 </div>
               </ScrollReveal>
            </div>

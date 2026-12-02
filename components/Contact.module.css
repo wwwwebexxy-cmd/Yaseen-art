@@ -17,6 +17,12 @@
   justify-content: center;
 }
 
+.contactIntro p {
+  color: var(--text-muted);
+  line-height: 1.6;
+  margin: 0.75rem 0 0;
+}
+
 .infoBlock {
   display: flex;
   align-items: center;
@@ -42,6 +48,8 @@
   font-size: 1.25rem;
   font-weight: 600;
   color: var(--foreground);
+  line-height: 1.5;
+  overflow-wrap: anywhere;
 }
 
 .mapColumn {

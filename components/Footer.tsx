@@ -1,4 +1,5 @@
 import styles from "./Footer.module.css";
+import BrandLogo from "./BrandLogo";
 
 export default function Footer() {
   const currentYear = new Date().getFullYear();
@@ -7,30 +8,37 @@ export default function Footer() {
     <footer className={styles.footer}>
       <div className={`container ${styles.container}`}>
         <div className={styles.brand}>
-          <div className={styles.logo}>
-            <span className="text-gradient">Luxe</span>Interiors
-          </div>
+          <a href="#home" className={styles.logo} aria-label="Yaseen Art & Decor LLC home">
+            <span className={styles.logoMark} aria-hidden="true">
+              <BrandLogo className={styles.logoImage} />
+            </span>
+            <span className={styles.brandCopy}>
+              <span className={styles.brandName}>Yaseen</span>
+              <span className={styles.brandDescriptor}>Art & Decor LLC</span>
+            </span>
+          </a>
           <p className={styles.description}>
-            Elevating your living spaces with bespoke interior design and premium aesthetics.
+            Fifteen years of interior design, installation and decorative work shaped around your space.
           </p>
         </div>
         
         <div className={styles.linksGroup}>
-          <h4 className={styles.columnTitle}>Company</h4>
+          <h4 className={styles.columnTitle}>Explore</h4>
           <a href="#about" className={styles.link}>About</a>
           <a href="#services" className={styles.link}>Services</a>
-          <a href="#features" className={styles.link}>Portfolio</a>
+          <a href="#features" className={styles.link}>Products & Portfolio</a>
         </div>
 
         <div className={styles.linksGroup}>
-          <h4 className={styles.columnTitle}>Legal</h4>
-          <a href="#" className={styles.link}>Privacy Policy</a>
-          <a href="#" className={styles.link}>Terms of Service</a>
+          <h4 className={styles.columnTitle}>Contact</h4>
+          <a href="tel:+971558037572" className={styles.link}>0558037572</a>
+          <a href="mailto:info@infoyaseenartuae.com" className={styles.link}>info@infoyaseenartuae.com</a>
+          <a href="mailto:sales@infoyaseenartuae.com" className={styles.link}>sales@infoyaseenartuae.com</a>
         </div>
       </div>
       
       <div className={styles.bottomBar}>
-        <p>&copy; {currentYear} Luxe Interiors. All rights reserved.</p>
+        <p>&copy; {currentYear} Yaseen Art & Decor LLC. All rights reserved.</p>
       </div>
     </footer>
   );
