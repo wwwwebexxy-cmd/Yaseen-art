@@ -1,23 +1,26 @@
-type BrandLogoProps = {
-  className?: string;
-};
+import styles from "./BrandLogo.module.css";
 
-export default function BrandLogo({ className }: BrandLogoProps) {
+export default function BrandLogo() {
   return (
-    <svg
-      className={className}
-      viewBox="920 0 1107 1490"
-      preserveAspectRatio="xMidYMid meet"
-      aria-hidden="true"
-      focusable="false"
-    >
-      <image
-        href="/yaseen-art-decor-logo.png"
-        x="0"
-        y="0"
-        width="3083"
-        height="2452"
-      />
-    </svg>
+    <span className={styles.brand} aria-hidden="true">
+      <svg
+        className={styles.emblem}
+        viewBox="185 -10 320 330"
+        preserveAspectRatio="xMidYMid meet"
+        focusable="false"
+      >
+        <image
+          href="/yaseen-art-decor-logo-full.png"
+          x="0"
+          y="0"
+          width="617"
+          height="491"
+        />
+      </svg>
+      <span className={styles.wordmark}>
+        <span className={styles.name}>Yaseen</span>
+        <span className={styles.descriptor}>ART &amp; DECOR LLC</span>
+      </span>
+    </span>
   );
 }

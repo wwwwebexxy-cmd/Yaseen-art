@@ -12,11 +12,7 @@ export default function Navbar() {
     <nav className={styles.navbar}>
       <Link href="#home" className={styles.logo} aria-label="Yaseen Art & Decor LLC home">
         <span className={styles.logoMark} aria-hidden="true">
-          <BrandLogo className={styles.logoImage} />
-        </span>
-        <span className={styles.brandCopy}>
-          <span className={styles.brandName}>Yaseen</span>
-          <span className={styles.brandDescriptor}>Art & Decor LLC</span>
+          <BrandLogo />
         </span>
       </Link>
       

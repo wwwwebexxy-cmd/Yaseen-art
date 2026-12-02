@@ -16,42 +16,16 @@
 .logo {
   display: flex;
   align-items: center;
-  gap: 0.75rem;
   color: var(--foreground);
   text-decoration: none;
 }
 
 .logoMark {
-  width: 52px;
-  height: 70px;
-  flex: 0 0 52px;
-}
-
-.logoImage {
   display: block;
-  width: 100%;
-  height: 100%;
-}
-
-.brandCopy {
-  display: flex;
-  flex-direction: column;
-  gap: 0.2rem;
-  line-height: 1;
-}
-
-.brandName {
-  font-size: 1.15rem;
-  font-weight: 700;
-  letter-spacing: 0.02em;
-}
-
-.brandDescriptor {
-  color: var(--primary);
-  font-size: 0.62rem;
-  font-weight: 600;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
+  width: 192px;
+  aspect-ratio: 855 / 244;
+  flex: 0 1 192px;
+  min-width: 0;
 }
 
 .navLinks {
@@ -87,22 +61,9 @@
     flex-wrap: wrap;
   }
   
-  .logo {
-    gap: 0.55rem;
-  }
-
   .logoMark {
-    width: 46px;
-    height: 62px;
-    flex-basis: 46px;
-  }
-
-  .brandName {
-    font-size: 1rem;
-  }
-
-  .brandDescriptor {
-    font-size: 0.55rem;
+    width: 160px;
+    flex-basis: 160px;
   }
 
   .mobileToggle {
