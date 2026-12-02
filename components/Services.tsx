@@ -1,3 +1,6 @@
+'use client';
+
+import { useState } from "react";
 import styles from "./Services.module.css";
 import ScrollReveal from "./ScrollReveal";
 
@@ -5,36 +8,38 @@ const services = [
   {
     title: "Custom Sculptures & Models",
     description: "Custom sculptures, special-shaped installations and architectural models.",
-    image: "https://images.unsplash.com/photo-1618219908412-a29a1bb7b86e?auto=format&fit=crop&w=800&q=80"
+    image: "/images/yaseen/service-sculptures.webp"
   },
   {
     title: "2D & 3D Figures",
     description: "Bespoke figures that bring creative visions to life in detailed 2D and 3D form.",
-    image: "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=800&q=80"
+    image: "/images/yaseen/service-figures.webp"
   },
   {
     title: "Event & Wedding Decor",
     description: "Decorative elements and memorable settings for weddings and special events.",
-    image: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80"
+    image: "/images/yaseen/service-events.webp"
   },
   {
     title: "Interior Decor & Fountains",
     description: "Interior decor elements, fountains and decorative water features (shalal).",
-    image: "https://images.unsplash.com/photo-1538688525198-9b88f6f53126?auto=format&fit=crop&w=800&q=80"
+    image: "/images/yaseen/service-fountains.webp"
   },
   {
     title: "Painting & Building Works",
     description: "Painting, wall plastering, artwork, building works and maintenance.",
-    image: "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=800&q=80"
+    image: "/images/yaseen/service-building.webp"
   },
   {
     title: "Decorative Materials & Installation",
     description: "Fiber mould, GRC, GRP and EIFS are durable, versatile materials for modern construction. Yaseen also provides expert fixing and decorative solutions with Styrofoam.",
-    image: "https://plus.unsplash.com/premium_photo-1683140589868-4f9b38110050?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    image: "/images/yaseen/service-installation.webp"
   }
 ];
 
 export default function Services() {
+  const [expandedService, setExpandedService] = useState<number | null>(null);
+
   return (
     <section id="services" className={styles.servicesSection}>
       <div className="container">
@@ -49,7 +54,13 @@ export default function Services() {
         <div className={styles.grid}>
           {services.map((service, index) => (
             <ScrollReveal key={index} direction="up" delay={0.2 + (index * 0.1)}>
-              <div className={styles.card}>
+              <button
+                type="button"
+                className={styles.card}
+                aria-label={`${service.title}. ${service.description}`}
+                aria-expanded={expandedService === index}
+                onClick={() => setExpandedService(expandedService === index ? null : index)}
+              >
                 <img src={service.image} alt={service.title} className={styles.cardImage} />
                 <div className={styles.overlay}>
                   <div className={styles.cardText}>
@@ -57,7 +68,7 @@ export default function Services() {
                     <p className={styles.cardDescription}>{service.description}</p>
                   </div>
                 </div>
-              </div>
+              </button>
             </ScrollReveal>
           ))}
         </div>

@@ -20,7 +20,7 @@
   left: 0;
   width: 100%;
   height: 100%;
-  background-image: url('https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=2000&q=80');
+  background-image: linear-gradient(90deg, rgba(0, 0, 0, 0.36), rgba(0, 0, 0, 0.06) 76%), url('/images/yaseen/hero-main.webp');
   background-size: cover;
   background-position: center;
   clip-path: polygon(0 0, 100% 0, 0 100%);
@@ -32,7 +32,7 @@
   left: 0;
   width: 100%;
   height: 100%;
-  background-image: url('https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&q=80&w=2000');
+  background-image: linear-gradient(0deg, rgba(0, 0, 0, 0.62), rgba(0, 0, 0, 0.04) 76%), url('/images/yaseen/hero-detail.webp');
   background-size: cover;
   background-position: center;
   clip-path: polygon(100% 0, 100% 100%, 0 100%);
@@ -127,15 +127,22 @@
   height: 120px;
 }
 
-@media (max-width: 768px) {
+@media (max-width: 860px) {
+  .heroSection {
+    min-height: max(100svh, 46rem);
+    padding: 0;
+  }
+
   .topLeftImage {
     clip-path: none;
     height: 50%;
+    background-position: 52% center;
   }
   .bottomRightImage {
     clip-path: none;
     top: 50%;
     height: 50%;
+    background-position: center;
   }
   .title {
     font-size: 3rem;
@@ -143,7 +150,7 @@
   }
   .overlayContent {
     max-width: 90%;
-    top: 10%;
+    top: 22%;
     left: 50%;
     transform: translateX(-50%);
     text-align: center;
@@ -159,11 +166,16 @@
     text-align: center;
     width: 100%;
   }
+
+  .ctaGroup {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
 }
 
 @media (max-width: 480px) {
   .title {
-    font-size: 2.5rem;
+    font-size: clamp(2rem, 9vw, 2.5rem);
   }
   .subtitle {
     font-size: 1rem;
@@ -181,7 +193,7 @@
     width: 100%;
   }
   .overlayContent {
-    top: 18%;
+    top: 24%;
   }
   .overlayContentRight {
     bottom: 18%;

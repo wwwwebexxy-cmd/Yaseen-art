@@ -8,15 +8,15 @@ export default function About() {
         <div className={styles.imageWrapper}>
           <ScrollReveal direction="right" className={styles.imageMain}>
             <img 
-              src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=800&q=80" 
-              alt="Beautifully designed living room" 
+              src="/images/yaseen/about-facade.webp"
+              alt="Decorative mouldings and stonework on a finished villa facade"
               style={{ width: '100%', height: '100%', objectFit: 'cover' }}
             />
           </ScrollReveal>
           <ScrollReveal direction="left" delay={0.3} className={styles.imageOverlap}>
             <img 
-              src="https://images.unsplash.com/photo-1554995207-c18c203602cb?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" 
-              alt="Interior design detail" 
+              src="/images/yaseen/about-sculpture.webp"
+              alt="Handcrafted swan sculpture and decorative fountain"
               style={{ width: '100%', height: '100%', objectFit: 'cover' }}
             />
           </ScrollReveal>

@@ -4,23 +4,21 @@ export default function BrandLogo() {
   return (
     <span className={styles.brand} aria-hidden="true">
       <svg
-        className={styles.emblem}
-        viewBox="185 -10 320 330"
+        className={styles.lockup}
+        viewBox="0 0 192 55"
         preserveAspectRatio="xMidYMid meet"
         focusable="false"
       >
-        <image
-          href="/yaseen-art-decor-logo-full.png"
-          x="0"
-          y="0"
-          width="617"
-          height="491"
-        />
+        <svg x="0" y="0" width="52" height="55" viewBox="180 -12 320 350">
+          <image href="/yaseen-art-decor-logo-full.png" x="0" y="0" width="617" height="491" />
+        </svg>
+        <svg x="59" y="4" width="133" height="32" viewBox="0 298 617 148">
+          <image href="/yaseen-art-decor-logo-full.png" x="0" y="0" width="617" height="491" />
+        </svg>
+        <svg x="59" y="39" width="133" height="12" viewBox="75 452 470 39">
+          <image href="/yaseen-art-decor-logo-full.png" x="0" y="0" width="617" height="491" />
+        </svg>
       </svg>
-      <span className={styles.wordmark}>
-        <span className={styles.name}>Yaseen</span>
-        <span className={styles.descriptor}>ART &amp; DECOR LLC</span>
-      </span>
     </span>
   );
 }
