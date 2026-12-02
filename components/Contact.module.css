@@ -19,8 +19,13 @@
 
 .contactIntro p {
   color: var(--text-muted);
+  font-size: 0.95rem;
   line-height: 1.6;
   margin: 0.75rem 0 0;
+}
+
+.contactIntro :global(.section-title) {
+  font-size: clamp(1.85rem, 3vw, 2.35rem);
 }
 
 .infoBlock {
@@ -40,12 +45,12 @@
 }
 
 .icon {
-  font-size: 2rem;
+  font-size: 1.75rem;
   color: var(--primary);
 }
 
 .infoText {
-  font-size: 1.25rem;
+  font-size: 1.1rem;
   font-weight: 600;
   color: var(--foreground);
   line-height: 1.5;
@@ -78,15 +83,21 @@
 }
 
 @media (max-width: 480px) {
+  .contactIntro :global(.section-title) {
+    font-size: 1.75rem;
+  }
+  .contactIntro p {
+    font-size: 0.875rem;
+  }
   .infoBlock {
     padding: 1rem;
     gap: 1rem;
   }
   .icon {
-    font-size: 1.5rem;
+    font-size: 1.25rem;
   }
   .infoText {
-    font-size: 1rem;
+    font-size: 0.9rem;
   }
   .mapColumn {
     min-height: 250px;
