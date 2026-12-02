@@ -223,7 +223,7 @@ export default function WorldGlobe() {
               target="_blank"
               rel="noopener noreferrer"
             >
-              Earth imagery: NASA Blue Marble
+              Earth imagery: Yaseen ART & DECOR LCC
             </a>
           </div>
         </div>
