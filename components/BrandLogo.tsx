@@ -5,7 +5,7 @@ export default function BrandLogo() {
   return (
     <span className={styles.brand} aria-hidden="true">
       <Image
-        src="/images/yaseen/yaseen-artistic-works-horizontal.png"
+        src="/images/yaseen/yaseen-artistic-works-horizontal-black-emblem.png"
         alt=""
         width={2172}
         height={724}
