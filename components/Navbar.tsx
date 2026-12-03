@@ -29,7 +29,7 @@ export default function Navbar() {
         <Link href="#home" className={styles.navLink} onClick={() => setIsOpen(false)}>Home</Link>
         <Link href="#about" className={styles.navLink} onClick={() => setIsOpen(false)}>About</Link>
         <Link href="#services" className={styles.navLink} onClick={() => setIsOpen(false)}>Services</Link>
-        {/* <Link href="#features" className={styles.navLink} onClick={() => setIsOpen(false)}>Why Choose Us</Link> */}
+        <Link href="#why-choose-us" className={styles.navLink} onClick={() => setIsOpen(false)}>Why Choose Us</Link>
         <Link href="#contact" className={styles.navLink} onClick={() => setIsOpen(false)}>Contact</Link>
       </div>
     </nav>
