@@ -4,7 +4,7 @@
   padding: 0;
   overflow: clip;
   isolation: isolate;
-  background: radial-gradient(ellipse at 68% 48%, rgba(186, 143, 86, 0.075), transparent 48%), #080807;
+  background: var(--background);
   border-top: 1px solid var(--card-border);
 }
 
@@ -85,7 +85,7 @@
 .locationCard a {
   width: fit-content;
   margin-top: 0.35rem;
-  color: var(--secondary);
+  color: var(--primary);
   font-size: 0.82rem;
   text-decoration: underline;
   text-underline-offset: 0.25rem;
@@ -140,7 +140,7 @@
   position: absolute;
   z-index: 0;
   inset: 0;
-  background-image: radial-gradient(rgba(217, 189, 141, 0.3) 0.8px, transparent 0.8px);
+  background-image: radial-gradient(rgba(140, 90, 39, 0.16) 0.8px, transparent 0.8px);
   background-size: 42px 42px;
   mask-image: radial-gradient(ellipse, black 36%, transparent 75%);
   pointer-events: none;
@@ -193,7 +193,8 @@
   left: 50%;
   bottom: 8%;
   transform: translate(-50%, 0.5rem);
-  color: var(--foreground);
+  color: #ffffff;
+  text-shadow: 0 1px 5px rgba(0, 0, 0, 0.75);
   font-size: 0.7rem;
   font-weight: 700;
   letter-spacing: 0.23em;

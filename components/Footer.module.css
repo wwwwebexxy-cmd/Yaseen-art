@@ -1,5 +1,5 @@
 .footer {
-  background: rgba(0, 0, 0, 0.94);
+  background: var(--background);
   border-top: 1px solid var(--card-border);
   padding-top: 4rem;
   margin-top: 4rem;
@@ -28,9 +28,9 @@
 
 .logoMark {
   display: block;
-  width: 192px;
-  aspect-ratio: 855 / 244;
-  flex: 0 1 192px;
+  width: 260px;
+  height: 87px;
+  flex: 0 1 260px;
   min-width: 0;
 }
 
@@ -89,8 +89,9 @@
     min-width: 100%;
   }
   .logoMark {
-    width: 160px;
-    flex-basis: 160px;
+    width: 230px;
+    height: 77px;
+    flex-basis: 230px;
   }
   .description {
     font-size: 0.875rem;

@@ -79,7 +79,7 @@
 
 .primaryBtn {
   background: var(--primary);
-  color: #171811;
+  color: #ffffff;
   padding: 1rem 2rem;
   border-radius: 999px;
   font-weight: 600;
@@ -92,7 +92,7 @@
   transform: translateY(-2px);
   box-shadow: 0 4px 25px var(--primary-glow);
   background: var(--secondary);
-  color: #171811;
+  color: #ffffff;
 }
 
 .secondaryBtn {
@@ -104,7 +104,7 @@
   font-size: 1.125rem;
   transition: all 0.3s ease;
   backdrop-filter: blur(10px);
-  border: 1px solid var(--card-border);
+  border: 1px solid rgba(255, 255, 255, 0.5);
 }
 
 .secondaryBtn:hover {

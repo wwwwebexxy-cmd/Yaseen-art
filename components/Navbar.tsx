@@ -10,7 +10,7 @@ export default function Navbar() {
 
   return (
     <nav className={styles.navbar}>
-      <Link href="#home" className={styles.logo} aria-label="Yaseen Art & Decor LLC home">
+      <Link href="#home" className={styles.logo} aria-label="Yaseen Artistic Works L.L.C.S.P home">
         <span className={styles.logoMark} aria-hidden="true">
           <BrandLogo />
         </span>

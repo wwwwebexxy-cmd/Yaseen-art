@@ -8,7 +8,7 @@ export default function Footer() {
     <footer className={styles.footer}>
       <div className={`container ${styles.container}`}>
         <div className={styles.brand}>
-          <a href="#home" className={styles.logo} aria-label="Yaseen Art & Decor LLC home">
+          <a href="#home" className={styles.logo} aria-label="Yaseen Artistic Works L.L.C.S.P home">
             <span className={styles.logoMark} aria-hidden="true">
               <BrandLogo />
             </span>

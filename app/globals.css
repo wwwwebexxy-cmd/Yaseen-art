@@ -1,13 +1,13 @@
 :root {
-  --background: #050505;
-  --foreground: #f7f3e9;
-  --primary: #ba8f56;
-  --primary-glow: rgba(186, 143, 86, 0.34);
-  --secondary: #d9bd8d;
-  --surface: #111111;
-  --card-bg: rgba(255, 255, 255, 0.045);
-  --card-border: rgba(186, 143, 86, 0.24);
-  --text-muted: #c4c4b7;
+  --background: #ffffff;
+  --foreground: #242a31;
+  --primary: #8c5a27;
+  --primary-glow: rgba(140, 90, 39, 0.2);
+  --secondary: #a97134;
+  --surface: #f8f7f4;
+  --card-bg: #ffffff;
+  --card-border: rgba(36, 42, 49, 0.14);
+  --text-muted: #5d6670;
 }
 
 html {
@@ -95,4 +95,5 @@ section {
     font-size: 1rem;
     margin-bottom: 2rem;
   }
+
 }

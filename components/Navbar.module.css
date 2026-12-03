@@ -3,12 +3,13 @@
   top: 0;
   left: 0;
   width: 100%;
-  padding: 1rem 2rem;
+  height: 88px;
+  padding: 0.4rem 2rem;
   display: flex;
   justify-content: space-between;
   align-items: center;
   z-index: 50;
-  background: rgba(0, 0, 0, 0.9);
+  background: rgba(255, 255, 255, 0.96);
   backdrop-filter: blur(10px);
   border-bottom: 1px solid var(--card-border);
 }
@@ -22,9 +23,9 @@
 
 .logoMark {
   display: block;
-  width: 192px;
-  aspect-ratio: 855 / 244;
-  flex: 0 1 192px;
+  width: 220px;
+  height: 74px;
+  flex: 0 1 220px;
   min-width: 0;
 }
 
@@ -55,15 +56,18 @@
 
 @media (max-width: 768px) {
   .navbar {
-    padding: 0.75rem 1rem;
+    height: auto;
+    min-height: 72px;
+    padding: 0.4rem 1rem;
     flex-direction: row;
     justify-content: space-between;
     flex-wrap: wrap;
   }
   
   .logoMark {
-    width: 160px;
-    flex-basis: 160px;
+    width: 170px;
+    height: 57px;
+    flex-basis: 170px;
   }
 
   .mobileToggle {

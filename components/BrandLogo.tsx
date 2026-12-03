@@ -5,11 +5,11 @@ export default function BrandLogo() {
   return (
     <span className={styles.brand} aria-hidden="true">
       <Image
-        src="/images/yaseen/yaseen-logo-horizontal.png"
+        src="/images/yaseen/yaseen-artistic-works-horizontal.png"
         alt=""
         width={2172}
         height={724}
-        sizes="(max-width: 768px) 160px, 192px"
+        sizes="(max-width: 768px) 170px, 260px"
         className={styles.image}
       />
     </span>
