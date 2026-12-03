@@ -74,9 +74,12 @@
 }
 
 .slideImage {
+  display: block;
   width: 100%;
-  height: 200px;
-  object-fit: cover;
+  height: auto;
+  aspect-ratio: 5 / 4;
+  object-fit: contain;
+  background: #fff;
 }
 
 .slideContent {

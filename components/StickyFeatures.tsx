@@ -9,49 +9,49 @@ const features = [
     id: 1,
     title: "European-Designed Pillars",
     description: "The Yaseen Art & Decor European-designed pillar adds elegance and sophistication to a space.",
-    image: "/portfolio/decorative-pillar.jpg",
-    width: 239,
-    height: 512,
+    image: "/portfolio/sticky-features/decorative-pillar.webp",
+    width: 1402,
+    height: 1122,
   },
   {
     id: 2,
     title: "3D Figures & Sculptures",
     description: "Exquisite 3D figures bring creativity and character to a space.",
-    image: "/portfolio/horse-figure.jpg",
-    width: 410,
-    height: 308,
+    image: "/portfolio/sticky-features/horse-figure.webp",
+    width: 1402,
+    height: 1122,
   },
   {
     id: 3,
     title: "Bespoke 2D Figures",
     description: "Custom figure designs turn creative visions into personalized artistic expressions.",
-    image: "/portfolio/swan-sculpture.jpg",
-    width: 615,
-    height: 615,
+    image: "/portfolio/sticky-features/swan-sculpture.webp",
+    width: 1402,
+    height: 1122,
   },
   {
     id: 4,
     title: "Styrofoam Shapes & Sculptures",
     description: "3D and 2D shapes and sculptures, including expanded and extruded polystyrene blocks and sheets.",
-    image: "/portfolio/sculptural-chair.jpg",
-    width: 458,
-    height: 812,
+    image: "/portfolio/sticky-features/sculptural-chair.webp",
+    width: 1402,
+    height: 1122,
   },
   {
     id: 5,
     title: "Building Decor & Installation",
     description: "Supply and installation of interior and exterior building decor, EIFS, exhibition stands and cabin partitions.",
-    image: "/portfolio/decorative-arch.jpg",
-    width: 615,
-    height: 615,
+    image: "/portfolio/sticky-features/decorative-arch.webp",
+    width: 1402,
+    height: 1122,
   },
   {
     id: 6,
     title: "Event Decor & Finishes",
     description: "Social and commercial event decor, wall plastering and paint artwork, Rockwool, GRC, fiber, GRP, fibre moulding and boxes.",
-    image: "/portfolio/eagle-sculpture.jpg",
-    width: 615,
-    height: 615,
+    image: "/portfolio/sticky-features/eagle-sculpture.webp",
+    width: 1402,
+    height: 1122,
   }
 ];
 
@@ -96,6 +96,8 @@ export default function StickyFeatures() {
                   alt={feature.title}
                   width={feature.width}
                   height={feature.height}
+                  quality={90}
+                  sizes="(max-width: 480px) 240px, (max-width: 768px) 280px, 350px"
                   className={styles.slideImage}
                 />
                 <div className={styles.slideContent}>
