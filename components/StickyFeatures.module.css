@@ -75,11 +75,12 @@
 
 .slideImage {
   display: block;
-  width: 100%;
+  width: 90%;
   height: auto;
   aspect-ratio: 5 / 4;
   object-fit: contain;
   background: #fff;
+  margin: 0.75rem auto 0;
 }
 
 .slideContent {
