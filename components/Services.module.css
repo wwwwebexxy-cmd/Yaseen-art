@@ -12,10 +12,11 @@
 
 .card {
   display: block;
-  width: 100%;
+  width: 90%;
+  margin-inline: auto;
   padding: 0;
   position: relative;
-  border-radius: 0;
+  border-radius: 12px;
   border: 0;
   background: transparent;
   color: inherit;
