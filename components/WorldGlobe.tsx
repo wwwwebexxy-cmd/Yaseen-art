@@ -195,13 +195,13 @@ export default function WorldGlobe() {
           <div className={styles.copy}>
             <span className={styles.eyebrow}>Our place in the world</span>
             <h2 id="globe-title">Find us in <span>Dubai.</span></h2>
-            <p>Visit us in Abu Hail, near the metro station, Dubai.</p>
+            <p>Visit us in ESSAB STEEL - WAREHOUSE NO. 09 - Arqoub Industrial - Sharjah - United Arab Emirates.</p>
             <div className={styles.locationCard}>
               <span className={styles.locationDot} aria-hidden="true" />
               <div>
-                <strong>Abu Hail · Dubai, UAE</strong>
+                <strong>Sharjah - United Arab Emirates</strong>
                 <a
-                  href="https://www.google.com/maps/search/?api=1&query=Abu+Hail+near+metro+station+Dubai"
+                  href="https://maps.app.goo.gl/pNC462ku3jkNwRoh8"
                   target="_blank"
                   rel="noopener noreferrer"
                 >
