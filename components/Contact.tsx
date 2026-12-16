@@ -32,7 +32,7 @@ export default function Contact() {
           <ScrollReveal direction="right" delay={0.3}>
             <div className={styles.infoBlock}>
               <span className={styles.icon}><FaMapMarkerAlt /></span>
-              <span className={styles.infoText}>Abu Hail, near the metro station, Dubai</span>
+              <span className={styles.infoText}>Ware House No.9 Arqoub Industrial-Sharjah-UAE</span>
             </div>
           </ScrollReveal>
         </div>
