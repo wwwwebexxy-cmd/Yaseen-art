@@ -26,14 +26,34 @@ const services = [
     image: "/images/yaseen/service-fountains.webp"
   },
   {
+    title: "Steam Room Work",
+    description: "Steam-room fit-outs with tiled seating, considered finishes and coordinated architectural details.",
+    image: "/images/yaseen/service-steam-room.webp"
+  },
+  {
+    title: "Hammam Work",
+    description: "Custom hammam interiors featuring marble platforms, detailed stonework and warm architectural finishes.",
+    image: "/images/yaseen/service-hammam.webp"
+  },
+  {
     title: "Painting & Building Works",
     description: "Painting, wall plastering, artwork, building works and maintenance.",
     image: "/images/yaseen/service-building.webp"
   },
   {
     title: "Decorative Materials & Installation",
-    description: "Fiber mould, GRC, GRP and EIFS are durable, versatile materials for modern construction. Yaseen also provides expert fixing and decorative solutions with Styrofoam.",
+    description: "Fiber mould, GRC and EIFS are durable, versatile materials for modern construction. Yaseen also provides expert fixing and decorative solutions with Styrofoam.",
     image: "/images/yaseen/service-installation.webp"
+  },
+  {
+    title: "GRP Work",
+    description: "Glass-reinforced polymer panels, columns and decorative architectural details, crafted and fitted for each project.",
+    image: "/images/yaseen/service-grp.webp"
+  },
+  {
+    title: "EPS Work",
+    description: "Lightweight EPS mouldings and decorative features for ceilings, walls and facades, shaped and installed to suit your space.",
+    image: "/images/yaseen/service-eps.webp"
   }
 ];
 
@@ -48,7 +68,7 @@ export default function Services() {
         </ScrollReveal>
         <ScrollReveal direction="up" delay={0.2}>
           <p className="section-subtitle">
-            From artistic features and decorative water elements to building finishes and event decor, our work pairs creative design with skilled installation.
+            From sculptures, fountains and event decor to steam rooms, hammams, GRP and EPS finishes, our team combines creative design with skilled installation.
           </p>
         </ScrollReveal>
         <div className={styles.grid}>
